@@ -1,0 +1,14 @@
+[
+  { "month": "Jan", "revenue": 41000, "visitors": 61000, "conversions": 2.2, "orders": 1350 },
+  { "month": "Feb", "revenue": 44000, "visitors": 63000, "conversions": 2.4, "orders": 1500 },
+  { "month": "Mar", "revenue": 48500, "visitors": 69000, "conversions": 2.8, "orders": 1930 },
+  { "month": "Apr", "revenue": 52000, "visitors": 75000, "conversions": 3.1, "orders": 2330 },
+  { "month": "May", "revenue": 58500, "visitors": 82000, "conversions": 3.3, "orders": 2710 },
+  { "month": "Jun", "revenue": 67000, "visitors": 92000, "conversions": 3.7, "orders": 3400 },
+  { "month": "Jul", "revenue": 65000, "visitors": 90000, "conversions": 3.4, "orders": 3060 },
+  { "month": "Aug", "revenue": 63500, "visitors": 88000, "conversions": 3.3, "orders": 2910 },
+  { "month": "Sep", "revenue": 69000, "visitors": 93000, "conversions": 3.6, "orders": 3350 },
+  { "month": "Oct", "revenue": 72500, "visitors": 95000, "conversions": 3.9, "orders": 3710 },
+  { "month": "Nov", "revenue": 76000, "visitors": 97000, "conversions": 4.1, "orders": 3980 },
+  { "month": "Dec", "revenue": 82500, "visitors": 100000, "conversions": 4.6, "orders": 4600 }
+]
